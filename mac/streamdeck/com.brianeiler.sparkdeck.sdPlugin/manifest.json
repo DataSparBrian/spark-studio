@@ -1,0 +1,123 @@
+{
+	"$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+	"Name": "Spark Deck",
+	"Version": "1.3.0.0",
+	"Author": "Brian Eiler",
+	"Description": "Start/stop toggles with live status for spark-studio on your DGX Spark nodes: the commercial and LAB studio on up to two nodes, and an optional LLM server in two variants. Nodes and models come from ~/.config/spark-studio/streamdeck.json.",
+	"Category": "Spark Deck",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"Icon": "imgs/plugin/marketplace",
+	"CodePath": "bin/plugin.js",
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "7.1"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "12"
+		}
+	],
+	"Nodejs": {
+		"Version": "20"
+	},
+	"UUID": "com.brianeiler.sparkdeck",
+	"Actions": [
+		{
+			"Name": "Studio (client work) - node 1",
+			"UUID": "com.brianeiler.sparkdeck.studio",
+			"Icon": "imgs/actions/studio",
+			"Tooltip": "Tap: start the commercial studio on node 1 and open it. When on: tap twice to stop and erase that session.",
+			"Controllers": [
+				"Keypad"
+			],
+			"SupportedInMultiActions": false,
+			"States": [
+				{
+					"Image": "imgs/actions/studio",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "LAB Studio - node 1",
+			"UUID": "com.brianeiler.sparkdeck.lab",
+			"Icon": "imgs/actions/lab",
+			"Tooltip": "Tap: start the LAB studio (adds non-commercial apps) on node 1. When on: tap twice to stop and erase that session.",
+			"Controllers": [
+				"Keypad"
+			],
+			"SupportedInMultiActions": false,
+			"States": [
+				{
+					"Image": "imgs/actions/lab",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "LLM model 1",
+			"UUID": "com.brianeiler.sparkdeck.hermes",
+			"Icon": "imgs/actions/hermes",
+			"Tooltip": "Tap: start LLM model 1 (llm-1 in streamdeck.json) on its node. When on: tap twice to stop it.",
+			"Controllers": [
+				"Keypad"
+			],
+			"SupportedInMultiActions": false,
+			"States": [
+				{
+					"Image": "imgs/actions/hermes",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Studio (client work) - node 2",
+			"UUID": "com.brianeiler.sparkdeck.studio-sparkle",
+			"Icon": "imgs/actions/studio-sparkle",
+			"Tooltip": "Tap: start the commercial studio on node 2 and open it. When on: tap twice to stop and erase that session.",
+			"Controllers": [
+				"Keypad"
+			],
+			"SupportedInMultiActions": false,
+			"States": [
+				{
+					"Image": "imgs/actions/studio-sparkle",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "LAB Studio - node 2",
+			"UUID": "com.brianeiler.sparkdeck.lab-sparkle",
+			"Icon": "imgs/actions/lab-sparkle",
+			"Tooltip": "Tap: start the LAB studio (adds non-commercial apps) on node 2. When on: tap twice to stop and erase that session.",
+			"Controllers": [
+				"Keypad"
+			],
+			"SupportedInMultiActions": false,
+			"States": [
+				{
+					"Image": "imgs/actions/lab-sparkle",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "LLM model 2",
+			"UUID": "com.brianeiler.sparkdeck.hermes-lightning",
+			"Icon": "imgs/actions/hermes-lightning",
+			"Tooltip": "Tap: start LLM model 2 (llm-2 in streamdeck.json) on its node. When on: tap twice to stop it.",
+			"Controllers": [
+				"Keypad"
+			],
+			"SupportedInMultiActions": false,
+			"States": [
+				{
+					"Image": "imgs/actions/hermes-lightning",
+					"ShowTitle": false
+				}
+			]
+		}
+	]
+}

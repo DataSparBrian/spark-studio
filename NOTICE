@@ -1,0 +1,24 @@
+spark-studio
+Copyright (C) 2026 Brian Eiler
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public
+License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later
+version. See LICENSE.
+
+Third-party software (not included in this repository; fetched at image build time at the pinned commits named in
+node/build/):
+
+  ComfyUI                     https://github.com/Comfy-Org/ComfyUI                     GPL-3.0
+  ComfyUI workflow templates  https://github.com/Comfy-Org/workflow_templates          MIT
+  ComfyUI-OpenPose-Studio     https://github.com/andreszs/ComfyUI-OpenPose-Studio      MIT
+      Modified at build time by node/build/third-party-nodes.sh and patch-openpose-studio.py: background image kept
+      in page memory only, update check disabled, editor-open and pose-seeding fixes (described in those files).
+  comfyui_controlnet_aux      https://github.com/Fannovel16/comfyui_controlnet_aux     Apache-2.0
+      Trimmed at build time to the DWPose wrappers.
+  NVIDIA PyTorch container    nvcr.io/nvidia/pytorch                                   NVIDIA container license
+  spark-vllm-docker (optional add-on, used from ~/spark-vllm-docker)
+                              https://github.com/eugr/spark-vllm-docker                MIT
+
+Models and LoRAs are not included either. They are downloaded from their publishers by deploy.sh and
+lora_intake.py, and each is governed by its own license, recorded per file in node/models.lock,
+node/models-lab.lock and node/loras.lock. Models in the LAB lane include non-commercial licenses.

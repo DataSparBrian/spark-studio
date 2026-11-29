@@ -1,0 +1,17 @@
+{
+  "name": "sparkdeck",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node tools/icons.mjs && node build.mjs",
+    "test": "node test/run.mjs"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "3.0.2"
+  },
+  "devDependencies": {
+    "@elgato/cli": "^1.10.2",
+    "esbuild": "^0.28.2"
+  }
+}

@@ -1,0 +1,4 @@
+node_modules/
+dist/
+com.brianeiler.sparkdeck.sdPlugin/bin/
+com.brianeiler.sparkdeck.sdPlugin/logs/

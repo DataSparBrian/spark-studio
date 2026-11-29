@@ -1,0 +1,2 @@
+# name	lane	licence	sha256 (sanitized)	source	note
+# Your LoRAs go in ~/.config/spark-studio/loras.lock on the node (lora_intake.py add ...); this repo copy stays empty.

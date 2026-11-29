@@ -1,0 +1,9 @@
+# Mounted only by `studio-up.sh --lab`: adds the non-commercial model store (read-only) to ComfyUI's search paths.
+lab:
+  base_path: /models-lab
+  diffusion_models: diffusion_models
+  text_encoders: text_encoders
+  vae: vae
+  loras: loras
+  checkpoints: checkpoints
+  latent_upscale_models: latent_upscale_models

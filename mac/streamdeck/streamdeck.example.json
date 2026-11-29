@@ -1,0 +1,14 @@
+{
+  "_comment": "Copy to ~/.config/spark-studio/streamdeck.json and restart the plugin. hosts: your nodes' SSH names (first = node 1, second = node 2). Optional per host: label (shown on keys), port (local tunnel port, default 18188, 18189, ...), llm (name of its LLM server on keys). llm: hermes-up.sh variants for the two LLM keys (from VLLM_VARIANTS in the node's node.env). keys: only needed to override the defaults (studio-1/lab-1 -> first host, studio-2/lab-2 -> second, llm-1/llm-2 -> first host, first/second model).",
+  "hosts": {
+    "spark-a": { "label": "SPARK A" },
+    "spark-b": { "label": "SPARK B", "llm": "VLLM" }
+  },
+  "llm": {
+    "fast": { "label": "FAST", "color": "#c6ff00" },
+    "big": { "label": "BIG" }
+  },
+  "keys": {
+    "llm-2": { "host": "spark-a", "variant": "big" }
+  }
+}

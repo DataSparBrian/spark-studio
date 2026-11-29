@@ -1,0 +1,24 @@
+# LAB lane model weights (NON-COMMERCIAL licences: demos / personal use only, never client work).
+# Same format as models.lock; files go to ~/studio/models-lab/<dir>/, fetched only by `deploy.sh --lab`.
+diffusion_models qwen_image_2.1_int8_convrot.safetensors Comfy-Org/Qwen-Image-2.1 a8342359c61979b06a8dafb1a47991fe1f30e994 diffusion_models/qwen_image_2.1_int8_convrot.safetensors qwen-research
+text_encoders qwen3vl_8b_int8_convrot.safetensors Comfy-Org/Qwen-Image-2.1 a8342359c61979b06a8dafb1a47991fe1f30e994 text_encoders/qwen3vl_8b_int8_convrot.safetensors qwen-research
+vae qwen_image_2.1_vae_bf16.safetensors Comfy-Org/Qwen-Image-2.1 a8342359c61979b06a8dafb1a47991fe1f30e994 vae/qwen_image_2.1_vae_bf16.safetensors qwen-research
+# LAB Photo to Video: Wan 2.2 I2V A14B experts (fp8_scaled - the FP8 app) + lightx2v 4-step LoRAs. Apache-2.0 - in the LAB lane by design.
+# umt5 text encoder, Wan 2.1 VAE and SeedVR2 7B come from the commercial store (LAB mounts both).
+diffusion_models wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors Comfy-Org/Wan-2.2 5df3a4a3ed0628002308022198249dbbbd045d09 split_files/diffusion_models/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors apache-2.0
+diffusion_models wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors Comfy-Org/Wan-2.2 5df3a4a3ed0628002308022198249dbbbd045d09 split_files/diffusion_models/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors apache-2.0
+loras wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors Comfy-Org/Wan-2.2 5df3a4a3ed0628002308022198249dbbbd045d09 split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors apache-2.0
+loras wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors Comfy-Org/Wan-2.2 5df3a4a3ed0628002308022198249dbbbd045d09 split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors apache-2.0
+# LAB Text to Video: Wan 2.2 T2V A14B experts (fp8_scaled - the FP8 app) + lightx2v 4-step v1.1 LoRAs. Apache-2.0 - in the LAB lane by design.
+diffusion_models wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors Comfy-Org/Wan-2.2 5df3a4a3ed0628002308022198249dbbbd045d09 split_files/diffusion_models/wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors apache-2.0
+diffusion_models wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors Comfy-Org/Wan-2.2 5df3a4a3ed0628002308022198249dbbbd045d09 split_files/diffusion_models/wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors apache-2.0
+loras wan2.2_t2v_lightx2v_4steps_lora_v1.1_high_noise.safetensors Comfy-Org/Wan-2.2 5df3a4a3ed0628002308022198249dbbbd045d09 split_files/loras/wan2.2_t2v_lightx2v_4steps_lora_v1.1_high_noise.safetensors apache-2.0
+loras wan2.2_t2v_lightx2v_4steps_lora_v1.1_low_noise.safetensors Comfy-Org/Wan-2.2 5df3a4a3ed0628002308022198249dbbbd045d09 split_files/loras/wan2.2_t2v_lightx2v_4steps_lora_v1.1_low_noise.safetensors apache-2.0
+# LAB LTX apps: LTX-2.5 22B distilled int8 + Gemma 4 12B TE + VAEs + x2 latent upscaler.
+# LTX-2.x Community License (free < $10M revenue) + Lightricks AUP (no sexually explicit output). Gated repo: needs a
+# Hugging Face read token in ~/.cache/huggingface/token on each node (deploy.sh hf_curl).
+diffusion_models ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors Lightricks/LTX-2.5 49b093a39c19169a8a81721dcc541e07e945232f diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors ltx-2.x-community
+text_encoders gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors Lightricks/LTX-2.5 49b093a39c19169a8a81721dcc541e07e945232f text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors ltx-2.x-community
+vae ltx-2.5-video-vae-bf16.safetensors Lightricks/LTX-2.5 49b093a39c19169a8a81721dcc541e07e945232f vae/ltx-2.5-video-vae-bf16.safetensors ltx-2.x-community
+vae ltx-2.5-audio-vae-bf16.safetensors Lightricks/LTX-2.5 49b093a39c19169a8a81721dcc541e07e945232f vae/ltx-2.5-audio-vae-bf16.safetensors ltx-2.x-community
+latent_upscale_models ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors Lightricks/LTX-2.5 49b093a39c19169a8a81721dcc541e07e945232f latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors ltx-2.x-community
